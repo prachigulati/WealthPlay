@@ -1,0 +1,198 @@
+[
+  {
+    "id": "psychology-of-the-pixel",
+    "title": "Psychology of the Pixel",
+    "overview": "Trading is 10% math and 90% character. Surrender your ego and learn to survive the emotional onslaught of the market.",
+    "duration_mins": 25,
+    "level": "intermediate",
+    "xp_to_unlock": 0,
+    "order": 1,
+    "modules": [
+      {
+        "id": "fomo-filter",
+        "title": "The FOMO Filter",
+        "summary": "Mastering the urge to revenge trade after a loss.",
+        "order": 1,
+        "duration_min": 5,
+        "xp_reward": 100,
+        "lock_rule": "sequential",
+        "required_prev": false,
+        "fixed_qna": [
+          {
+            "q": "What is 'Revenge Trading'?",
+            "a": "It's an emotional response to a loss where a trader immediately increases size or takes excessive risk to 'make it back.' It is the fastest way to blow an account."
+          },
+          {
+            "q": "How does Loss Aversion Bias affect my P&L?",
+            "a": "The pain of losing ₹1,000 is psychologically twice as powerful as the joy of winning ₹1,000. This causes traders to hold losing positions too long and sell winners too early."
+          }
+        ]
+      },
+      {
+        "id": "red-screen-survival",
+        "title": "Red-Screen Survival",
+        "summary": "Maintaining tactical discipline during artificial market chaos.",
+        "order": 2,
+        "duration_min": 5,
+        "xp_reward": 150,
+        "lock_rule": "sequential",
+        "required_prev": true,
+        "fixed_qna": [
+          {
+            "q": "When should I 'Do Nothing'?",
+            "a": "When the market enters high-volatility panic without a change in the underlying thesis. If your stop-loss isn't hit, the plan hasn't changed. Noise is not a signal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quant-technical",
+    "title": "Quant Technical Mastery",
+    "overview": "Stop drawing lines and start understanding the calculus of momentum and volume.",
+    "duration_mins": 30,
+    "level": "advanced",
+    "xp_to_unlock": 250,
+    "order": 2,
+    "modules": [
+      {
+        "id": "rsi-math",
+        "title": "The Math Behind RSI",
+        "summary": "Calculated Relative Strength and internal momentum.",
+        "order": 1,
+        "duration_min": 5,
+        "xp_reward": 100,
+        "lock_rule": "sequential",
+        "required_prev": false,
+        "fixed_qna": [
+          {
+            "q": "How is RSI actually calculated?",
+            "a": "RSI = 100 - [100 / (1 + RS)], where RS is the average gain of up periods divided by the average loss of down periods. It measures internal strength, not just price."
+          }
+        ]
+      },
+      {
+        "id": "indicator-synergy",
+        "title": "Indicator Synergy",
+        "summary": "Eliminating redundancy in your strategy profile.",
+        "order": 2,
+        "duration_min": 5,
+        "xp_reward": 150,
+        "lock_rule": "sequential",
+        "required_prev": true,
+        "fixed_qna": [
+          {
+            "q": "Why is using three Moving Averages redundant?",
+            "a": "Because they all measure the same thing: Price Lag. A synergistic profile requires one trend indicator (MA), one momentum (RSI), and one volume (OBV)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chart-patterns-pro",
+    "title": "Elite Chart Formations",
+    "overview": "Master the geometry of market sentiment through professional chart patterns.",
+    "duration_mins": 40,
+    "level": "intermediate",
+    "xp_to_unlock": 500,
+    "order": 3,
+    "modules": [
+      {
+        "id": "reversal-patterns",
+        "title": "Reversal Geometry",
+        "summary": "Head & Shoulders and Double Tops.",
+        "order": 1,
+        "duration_min": 7,
+        "xp_reward": 100,
+        "lock_rule": "sequential",
+        "required_prev": false,
+        "fixed_qna": [
+          {
+            "q": "What defines a 'Head and Shoulders' pattern?",
+            "a": "A high peak (head) flanked by two lower peaks (shoulders). The 'Neckline' connects the lows; a break below this line confirms a bearish reversal."
+          },
+          {
+            "q": "How do I trade a Double Top?",
+            "a": "Wait for the price to fail at the same resistance twice. Only enter SHORT when the price breaks below the 'swing low' valley between the two peaks."
+          }
+        ]
+      },
+      {
+        "id": "continuation-patterns",
+        "title": "Momentum Continuations",
+        "summary": "Flags, Pennants, and Cups.",
+        "order": 2,
+        "duration_min": 7,
+        "xp_reward": 100,
+        "lock_rule": "sequential",
+        "required_prev": true,
+        "fixed_qna": [
+          {
+            "q": "What is the 'Pole' in a Bull Flag?",
+            "a": "The rapid, near-vertical price rise before the consolidation. The Flag is the brief pullback; the target is typically the length of the pole."
+          }
+        ]
+      },
+      {
+        "id": "candlestick-mastery",
+        "title": "The Hammer & The Engulfing",
+        "summary": "Single and Double candle triggers.",
+        "order": 3,
+        "duration_min": 5,
+        "xp_reward": 100,
+        "lock_rule": "sequential",
+        "required_prev": true,
+        "fixed_qna": [
+          {
+            "q": "What does a Bullish Engulfing candle signify?",
+            "a": "A large green candle that completely 'swallows' the previous small red candle. It indicates buyers have completely overwhelmed the sellers."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "market-survival",
+    "title": "Market Survival & Mechanics",
+    "overview": "Advanced execution: Stop-Loss, Short Selling, and Margin.",
+    "duration_mins": 20,
+    "level": "intermediate",
+    "xp_to_unlock": 100,
+    "order": 4,
+    "modules": [
+      {
+        "id": "stop-loss-elite",
+        "title": "Tactical Stop-Loss",
+        "summary": "How to protect your capital from total wipeout.",
+        "order": 1,
+        "duration_min": 5,
+        "xp_reward": 100,
+        "lock_rule": "sequential",
+        "required_prev": false,
+        "fixed_qna": [
+          {
+            "q": "Why is a Stop-Loss mandatory for Elite traders?",
+            "a": "It removes emotion from the exit. You decide your maximum loss BEFORE the heat of battle. Completing this unlocks the Stop-Loss feature in the trading terminal."
+          }
+        ]
+      },
+      {
+        "id": "short-selling-mechanics",
+        "title": "Short Selling: Profit from Panic",
+        "summary": "Making money when a stock goes down.",
+        "order": 2,
+        "duration_min": 5,
+        "xp_reward": 150,
+        "lock_rule": "sequential",
+        "required_prev": true,
+        "fixed_qna": [
+          {
+            "q": "What is Short Selling?",
+            "a": "Borrowing shares to sell them at a high price, then buying them back cheaper later. It allows you to profit in Bear markets, but carries infinite theoretical risk."
+          }
+        ]
+      }
+    ]
+  }
+]
